@@ -1,0 +1,102 @@
+{
+ "_note": "4명 초안. src.png를 만들고 head 사각형을 잰 뒤 head만 채우면 된다. level full, 재료 5장 + 얼굴 파츠 4장 + 원화 1장 = 10장(하루 한도).",
+ "char-a": {
+  "key": "char-a",
+  "level": "full",
+  "who": "young Korean swordswoman in Joseon-era travelling clothes",
+  "hair": "long black hair tied back in a low braid falling behind the shoulder",
+  "head": null,
+  "arms": {
+   "L": {
+    "look": "a single-edged sword held point-down in the hand",
+    "upper": "upper arm in a pale hemp sleeve",
+    "fore": "forearm with a cloth wrist wrap",
+    "hand": "hand gripping the sword hilt"
+   },
+   "R": {
+    "look": "nothing, the hand is open and empty",
+    "upper": "upper arm in a pale hemp sleeve",
+    "fore": "bare forearm",
+    "hand": "open empty hand"
+   }
+  },
+  "front": "LR",
+  "hairBack": "down the back to the waist, gathered into one braid",
+  "concept_prompt": "Full-body standing character illustration, Korean historical fantasy, clean anime game-art style. A young swordswoman in a pale hemp durumagi coat over dark trousers, cloth belt, straw sandals, a single-edged sword held point-down in one hand, other arm relaxed away from the body. Frontal face, both eyes visible, plain flat light grey background, no shadow, no props, head to toe with margin."
+ },
+ "char-b": {
+  "key": "char-b",
+  "level": "full",
+  "who": "female starship pilot in a light flight suit",
+  "hair": "short cropped dark hair",
+  "head": null,
+  "arms": {
+   "L": {
+    "look": "a flight helmet held by the visor rim in the hand",
+    "upper": "upper arm in a light grey flight suit sleeve",
+    "fore": "forearm in the same suit with a cuff",
+    "hand": "gloved hand holding the helmet"
+   },
+   "R": {
+    "look": "nothing, the hand is open and empty",
+    "upper": "upper arm in a light grey flight suit sleeve",
+    "fore": "forearm in the same suit",
+    "hand": "open empty hand"
+   }
+  },
+  "front": "LR",
+  "concept_prompt": "Full-body standing character illustration, science fiction, clean anime game-art style. A female starship pilot in a fitted light grey and orange flight suit with soft armor panels, boots, short dark hair, holding a flight helmet by the rim in one hand, other arm away from the body. Frontal face, both eyes visible, plain flat light grey background, no shadow, no props, head to toe with margin."
+ },
+ "char-c": {
+  "key": "char-c",
+  "level": "full",
+  "who": "young barista in a modern cafe apron",
+  "hair": "shoulder-length brown hair tucked behind the ears",
+  "head": null,
+  "arms": {
+   "L": {
+    "look": "a ceramic cup and saucer held in the hand",
+    "upper": "upper arm in a rolled white shirt sleeve",
+    "fore": "bare forearm",
+    "hand": "hand holding the cup and saucer"
+   },
+   "R": {
+    "look": "nothing, the hand is open and empty",
+    "upper": "upper arm in a rolled white shirt sleeve",
+    "fore": "bare forearm",
+    "hand": "open empty hand"
+   }
+  },
+  "front": "LR",
+  "concept_prompt": "Full-body standing character illustration, modern everyday setting, clean anime game-art style. A young barista in a white shirt with rolled sleeves, dark canvas apron, black trousers and sneakers, holding a ceramic cup and saucer in one hand, the other arm relaxed away from the body. Frontal face, both eyes visible, plain flat light grey background, no shadow, no props, head to toe with margin."
+ },
+ "char-d": {
+  "key": "char-d",
+  "level": "full",
+  "who": "dark fantasy mage in a long robe",
+  "hair": "long silver hair falling behind the shoulders",
+  "head": null,
+  "arms": {
+   "L": {
+    "look": "a gnarled wooden staff held upright in the hand",
+    "upper": "upper arm in a deep violet robe sleeve",
+    "fore": "forearm in the same sleeve",
+    "hand": "hand gripping the staff"
+   },
+   "R": {
+    "look": "nothing, the hand is open and empty",
+    "upper": "upper arm in a deep violet robe sleeve",
+    "fore": "bare forearm",
+    "hand": "open empty hand"
+   }
+  },
+  "front": "LR",
+  "hairBehind": true,
+  "hairBack": "long and straight down the back to the hips",
+  "cloth": {
+   "clothA": "a long torn robe hem falling behind the legs"
+  },
+  "clothBack": "one continuous back panel of the robe behind the legs, down to a torn hem",
+  "concept_prompt": "Full-body standing character illustration, dark fantasy, clean anime game-art style. A mage in a deep violet robe with a long torn hem, leather belt and pouches, long silver hair, holding a gnarled wooden staff upright in one hand, other arm away from the body, robe falling behind the legs. Frontal face, both eyes visible, plain flat light grey background, no shadow, no props, head to toe with margin."
+ }
+}
