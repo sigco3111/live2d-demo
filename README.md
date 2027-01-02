@@ -19,11 +19,13 @@ npm run build    # dist/ (vite build --base=./)
 |---|---|---|---|---|
 | `test1` | 붉은 머리 모험가 | 서양 판타지 | 24 | image.create 원화 + image.edit 재료 9장 |
 | `clockkeeper` | 시계탑의 태엽지기 | 스팀펑크/고딕 | 29 | 스킬 저장소의 견본(MIT) |
+| `chara` | 조선풍 검객 | 동양 판타지 | 25 | 2027-01-01 추가 (image.create 원화 + image.edit 재료 9장) |
+| `char-b` | SF 조종사 | SF | 23 | 2027-01-02 추가. 표정 '차가운 입'은 이미지 한도 때문에 중립 입으로 대체 |
 
 ## 검수
 
 ```bash
-node check.mjs test1 clockkeeper
+node check.mjs test1 clockkeeper chara char-b
 ```
 
 `check/<키>_joints.jpg`(관절을 양 끝까지 보낸 확대), `check/<키>_face.jpg`(고개 좌우·깜빡임), `check/<키>_expr.jpg`(시선·표정·입)를 남기고 움직인 픽셀과 오류 수를 찍습니다.
